@@ -2,7 +2,6 @@
 
 This project extracts **Organisation**, **Person Name**, and **PAN** entities from a SEBI order PDF and identifies the relation `PAN_Of` using **Python** and optionally an **open-source LLM (Mistral 7B via Ollama)**.
 
-It was developed as part of the **IntelliSQR AI Assignment** for Data Science & BI.
 
 ---
 
